@@ -8,7 +8,7 @@ Master_Thesis/
 ├── pcb_design_files/
 │   └── Contains KiCAD 9.0 files 
 ├── programming_guides/
-│   └── Contains programming setup and code import guide
+│   └── Contains IDE setup and code import guide
 ├── stm32c0_codes/
     └── Demo code for funtional board incl. USB, I2C.
 ```
